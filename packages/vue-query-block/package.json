@@ -1,6 +1,6 @@
 {
   "name": "@m8a/graphql-codegen-vue-query-block",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Write your GraphQL documents in Vue SFC `<query>` blocks to generate code with GraphQL Code Generator.",
   "author": "Dreamonkey Srl <info@dreamonkey.com> (https://dreamonkey.com)",
   "contributors": [

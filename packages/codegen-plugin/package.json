@@ -1,6 +1,6 @@
 {
   "name": "@m8a/graphql-codegen-vue-apollo-plugin",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "graphql-typed-document-node compatible GraphQL Code Generator plugin for Vue Apollo",
   "author": "Dreamonkey Srl <info@dreamonkey.com> (https://dreamonkey.com)",
   "contributors": [
