@@ -1,4 +1,6 @@
-# @dreamonkey/graphql-codegen-vue-query-block
+# @m8a/graphql-codegen-vue-query-block
+
+> **`@m8a` fork.** Republished from [`@dreamonkey/graphql-codegen-vue-query-block`](https://github.com/dreamonkey/graphql-codegen-stack) under the `@m8a` npm scope, carrying GraphQL Code Generator 7 support ([upstream PR #8](https://github.com/dreamonkey/graphql-codegen-stack/pull/8)) until it lands upstream. **All original work and credit belong to [Dreamonkey Srl](https://dreamonkey.com).** Licensed MIT — see [`LICENSE`](./LICENSE).
 
 Write your GraphQL documents in Vue SFC `<query>` blocks to generate code with GraphQL Code Generator.
 
@@ -11,7 +13,7 @@ Make sure you have installed and configured GraphQL Code Generator first:
 Install the package:
 
 ```shell
-pnpm add -D @dreamonkey/graphql-codegen-vue-query-block
+pnpm add -D @m8a/graphql-codegen-vue-query-block
 ```
 
 ### GraphQL Code Generator config
@@ -26,7 +28,7 @@ const config: CodegenConfig = {
   // ...
   documents: [
     /* ... other kinds of documents, if any */ {
-      'src/**/*.vue': { loader: '@dreamonkey/graphql-codegen-vue-query-block' },
+      'src/**/*.vue': { loader: '@m8a/graphql-codegen-vue-query-block' },
     },
   ],
   // ...
@@ -49,7 +51,7 @@ const vueFiles = glob.sync('src/**/*.vue');
 const vueDocuments: CodegenConfig['documents'] = {};
 for (const file of vueFiles) {
   vueDocuments[file] = {
-    loader: '@dreamonkey/graphql-codegen-vue-query-block',
+    loader: '@m8a/graphql-codegen-vue-query-block',
   };
 }
 
@@ -70,7 +72,7 @@ Add the plugin to your Vite config:
 // vite.config.ts
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
-import vueQueryBlock from '@dreamonkey/graphql-codegen-vue-query-block/vite';
+import vueQueryBlock from '@m8a/graphql-codegen-vue-query-block/vite';
 
 export default defineConfig({
   // ...
@@ -100,7 +102,7 @@ module.exports = configure(function (/* ctx */) {
       // ...
       vitePlugins: [
         // ...
-        ['@dreamonkey/graphql-codegen-vue-query-block/vite'],
+        ['@m8a/graphql-codegen-vue-query-block/vite'],
         // ...
       ],
     },
@@ -147,7 +149,7 @@ const vueFiles = glob.sync('src/**/*.vue');
 const vueDocuments: CodegenConfig['documents'] = {};
 for (const file of vueFiles) {
   vueDocuments[file] = {
-    loader: '@dreamonkey/graphql-codegen-vue-query-block',
+    loader: '@m8a/graphql-codegen-vue-query-block',
   };
 }
 
@@ -168,7 +170,7 @@ const config: CodegenConfig = {
       plugins: [
         'typescript-operations',
         'typed-document-node',
-        '@dreamonkey/graphql-codegen-vue-apollo-plugin',
+        '@m8a/graphql-codegen-vue-apollo-plugin',
       ],
     },
   },

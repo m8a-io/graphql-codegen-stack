@@ -1,4 +1,6 @@
-# @dreamonkey/graphql-codegen-vue-apollo-plugin
+# @m8a/graphql-codegen-vue-apollo-plugin
+
+> **`@m8a` fork.** Republished from [`@dreamonkey/graphql-codegen-vue-apollo-plugin`](https://github.com/dreamonkey/graphql-codegen-stack) under the `@m8a` npm scope, carrying GraphQL Code Generator 7 support ([upstream PR #8](https://github.com/dreamonkey/graphql-codegen-stack/pull/8)) until it lands upstream. **All original work and credit belong to [Dreamonkey Srl](https://dreamonkey.com).** Licensed MIT — see [`LICENSE`](./LICENSE).
 
 [GraphQL Code Generator](https://github.com/dotansimha/graphql-code-generator) plugin for [Vue Apollo](https://github.com/vuejs/apollo) on steroids 🚀
 
@@ -12,7 +14,7 @@ Make sure you have installed and configured GraphQL Code Generator and Vue Apoll
 Install the package:
 
 ```shell
-pnpm add -D @dreamonkey/graphql-codegen-vue-apollo-plugin
+pnpm add -D @m8a/graphql-codegen-vue-apollo-plugin
 ```
 
 Add the plugin to your codegen config:
@@ -33,7 +35,7 @@ const config: CodegenConfig = {
         'typescript-operations',
 
         // Add the plugin here
-        '@dreamonkey/graphql-codegen-vue-apollo-plugin',
+        '@m8a/graphql-codegen-vue-apollo-plugin',
       ],
     },
   },
@@ -136,7 +138,7 @@ const posts = computed(() => result.value?.posts ?? []);
 //      ^? ComputedRef<PostDetailsFragment[]>
 ```
 
-`@dreamonkey/graphql-codegen-vue-apollo-plugin`:
+`@m8a/graphql-codegen-vue-apollo-plugin`:
 
 ```ts
 import { useGetPostsQuery } from './path/to/generated/graphql';
@@ -178,7 +180,7 @@ async function create() {
 }
 ```
 
-`@dreamonkey/graphql-codegen-vue-apollo-plugin`:
+`@m8a/graphql-codegen-vue-apollo-plugin`:
 
 ```ts
 import { ApolloError } from '@apollo/client/errors';

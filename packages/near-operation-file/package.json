@@ -1,21 +1,24 @@
 {
-  "name": "@dreamonkey/graphql-codegen-near-operation-file",
+  "name": "@m8a/graphql-codegen-near-operation-file",
   "version": "0.2.0",
   "description": "Write your documents in `.graphql` files, then import the generated code from `.graphql` files in your code!",
   "author": "Dreamonkey Srl <info@dreamonkey.com> (https://dreamonkey.com)",
   "contributors": [
     "Yusuf Kandemir <y.kandemir@dreamonkey.com>"
   ],
-  "homepage": "https://github.com/dreamonkey/graphql-codegen-stack/tree/main/packages/near-operation-file#readme",
+  "homepage": "https://github.com/m8a-io/graphql-codegen-stack/tree/main/packages/near-operation-file#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dreamonkey/graphql-codegen-stack.git",
+    "url": "git+https://github.com/m8a-io/graphql-codegen-stack.git",
     "directory": "packages/near-operation-file"
   },
   "bugs": {
-    "url": "https://github.com/dreamonkey/graphql-codegen-stack/issues"
+    "url": "https://github.com/m8a-io/graphql-codegen-stack/issues"
   },
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "exports": {

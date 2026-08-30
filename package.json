@@ -1,5 +1,5 @@
 {
-  "name": "@dreamonkey/graphql-codegen-stack-monorepo",
+  "name": "@m8a/graphql-codegen-stack-monorepo",
   "packageManager": "pnpm@8.9.2",
   "private": true,
   "scripts": {

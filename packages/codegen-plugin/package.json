@@ -1,21 +1,24 @@
 {
-  "name": "@dreamonkey/graphql-codegen-vue-apollo-plugin",
+  "name": "@m8a/graphql-codegen-vue-apollo-plugin",
   "version": "0.2.0",
   "description": "graphql-typed-document-node compatible GraphQL Code Generator plugin for Vue Apollo",
   "author": "Dreamonkey Srl <info@dreamonkey.com> (https://dreamonkey.com)",
   "contributors": [
     "Yusuf Kandemir <y.kandemir@dreamonkey.com>"
   ],
-  "homepage": "https://github.com/dreamonkey/graphql-codegen-stack/tree/main/packages/codegen-plugin#readme",
+  "homepage": "https://github.com/m8a-io/graphql-codegen-stack/tree/main/packages/codegen-plugin#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dreamonkey/graphql-codegen-stack.git",
+    "url": "git+https://github.com/m8a-io/graphql-codegen-stack.git",
     "directory": "packages/codegen-plugin"
   },
   "bugs": {
-    "url": "https://github.com/dreamonkey/graphql-codegen-stack/issues"
+    "url": "https://github.com/m8a-io/graphql-codegen-stack/issues"
   },
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "exports": {

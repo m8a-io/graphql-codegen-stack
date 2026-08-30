@@ -1,4 +1,6 @@
-# @dreamonkey/graphql-codegen-near-operation-file
+# @m8a/graphql-codegen-near-operation-file
+
+> **`@m8a` fork.** Republished from [`@dreamonkey/graphql-codegen-near-operation-file`](https://github.com/dreamonkey/graphql-codegen-stack) under the `@m8a` npm scope, carrying GraphQL Code Generator 7 support ([upstream PR #8](https://github.com/dreamonkey/graphql-codegen-stack/pull/8)) until it lands upstream. **All original work and credit belong to [Dreamonkey Srl](https://dreamonkey.com).** Licensed MIT — see [`LICENSE`](./LICENSE).
 
 <!-- TODO: Create a new package for(or convert this package to) an opinionated, ready to use GraphQL Code Generator preset -->
 
@@ -14,7 +16,7 @@ Make sure you have installed and configured GraphQL Code Generator and the near-
 Install the package:
 
 ```shell
-pnpm add -D @dreamonkey/graphql-codegen-near-operation-file
+pnpm add -D @m8a/graphql-codegen-near-operation-file
 ```
 
 ### GraphQL Code Generator config
@@ -62,7 +64,7 @@ Add the plugin to your Vite config:
 ```ts
 // vite.config.ts
 import { defineConfig } from 'vite';
-import graphqlNearOperationFile from '@dreamonkey/graphql-codegen-near-operation-file';
+import graphqlNearOperationFile from '@m8a/graphql-codegen-near-operation-file';
 
 export default defineConfig({
   plugins: [
@@ -88,7 +90,7 @@ module.exports = configure(function (/* ctx */) {
       // ...
       vitePlugins: [
         // ...
-        ['@dreamonkey/graphql-codegen-near-operation-file'],
+        ['@m8a/graphql-codegen-near-operation-file'],
         // ...
       ],
     },
